@@ -978,3 +978,36 @@ tests:
     - maxvel.63
     rm_files:
     - dg_mass_balance.txt
+  adcirc_dg_quarterannular:
+    path: adcirc/adcirc_dg_quarterannular
+    model: adcirc
+    parallel: false
+    hotstart: false
+    output_files:
+    - fort.51
+    - fort.52
+    - fort.53
+    - fort.54
+    - fort.61
+    - fort.62
+    - fort.63
+    - fort.64
+    - maxele.63
+    - maxvel.63
+    rm_files:
+    - dg_mass_balance.txt
+  adcirc_dg_quarterannular-parallel:
+    path: adcirc/adcirc_dg_quarterannular-parallel
+    model: adcirc
+    parallel: true
+    ncpu: 4
+    hotstart: false
+    output_files:
+    - fort.61
+    - fort.62
+    - fort.63
+    - fort.64
+    - maxele.63
+    - maxvel.63
+    rm_files:
+    - dg_mass_balance.txt
