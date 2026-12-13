@@ -941,3 +941,40 @@ tests:
     - fort.62
     - maxele.63
     - maxvel.63
+  adcirc_dg_bowl:
+    path: adcirc/adcirc_dg_bowl
+    model: adcirc
+    parallel: false
+    hotstart: false
+    output_files:
+    - fort.63
+    - fort.64
+    - maxele.63
+    - maxvel.63
+    rm_files:
+    - dg_mass_balance.txt
+  adcirc_dg_bowl-parallel:
+    path: adcirc/adcirc_dg_bowl-parallel
+    model: adcirc
+    parallel: true
+    ncpu: 4
+    hotstart: false
+    output_files:
+    - fort.63
+    - fort.64
+    - maxele.63
+    - maxvel.63
+    rm_files:
+    - dg_mass_balance.txt
+  adcirc_dg_beach:
+    path: adcirc/adcirc_dg_beach
+    model: adcirc
+    parallel: false
+    hotstart: false
+    output_files:
+    - fort.63
+    - fort.64
+    - maxele.63
+    - maxvel.63
+    rm_files:
+    - dg_mass_balance.txt

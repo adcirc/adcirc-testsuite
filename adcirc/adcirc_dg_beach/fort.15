@@ -1,0 +1,55 @@
+tidal sloping beach                      ! RUNDES
+DGCG-TEST                                ! RUNID
+1                                        ! NFOVER
+1                                        ! NABOUT
+460                                      ! NSCREEN
+0                                        ! IHOT
+1                                        ! ICS - Cartesian
+4                                        ! IM - 2DDI with DG continuity
+0                                        ! NOLIBF - 0 linear (TAU below; 0 -> frictionless), 1 quadratic (CF below)
+2                                        ! NOLIFA (0 linear, also linearizes DG continuity; 2 wetting/drying)
+1                                        ! NOLICA
+1                                        ! NOLICAT
+0                                        ! NWP
+0                                        ! NCOR
+0                                        ! NTIP
+0                                        ! NWS
+1                                        ! NRAMP
+9.81                                     ! G
+0.005                                    ! TAU0 (unused by DG)
+3.91                                     ! DTDP
+0.0                                      ! STATIM
+0.0                                      ! REFTIM
+2.0000000000                             ! RNDAY
+0.25                                     ! DRAMP
+0.35 0.30 0.35                           ! A00 B00 C00
+0.01 0 0 0.01                            ! H0 NODEDRYMIN NODEWETMIN VELMIN
+0.0 0.0                                  ! SLAM0 SFEA0
+0.0                                      ! TAU (NOLIBF=0, 1/s) or CF (NOLIBF=1, drag coefficient)
+0.0                                      ! ESLM - lateral viscosity (off)
+0.0                                      ! CORI
+0                                        ! NTIF
+1                                        ! NBFR
+T1                                       ! BOUNTAG
+1.454441043329e-04 1.0 0.0               ! AMIG FF FACE
+T1                                       ! ALPHAE
+1.0 0.0
+1.0 0.0
+1.0 0.0
+1.0 0.0
+1.0 0.0
+1.0 0.0
+1.0 0.0
+110.0                                    ! ANGINN
+0 0.0 0.0 0                              ! NOUTE TOUTSE TOUTFE NSPOOLE
+0                                        ! NSTAE
+0 0.0 0.0 0                              ! NOUTV TOUTSV TOUTFV NSPOOLV
+0                                        ! NSTAV
+1 0.0 2.0000000000 460                   ! NOUTGE TOUTSGE TOUTFGE NSPOOLGE
+1 0.0 2.0000000000 460                   ! NOUTGV TOUTSGV TOUTFGV NSPOOLGV
+0                                        ! NFREQ
+0.0 0.0 1 0.0                            ! THAS THAF NHAINC FMV
+0 0 0 0                                  ! NHASE NHASV NHAGE NHAGV
+0 0                                      ! NHSTAR NHSINC
+1 0 1.E-10 25                            ! ITITER ISLDIA CONVCR ITMAX
+&dgControl massCheck=.true. /
